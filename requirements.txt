@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+numpy
+flask
+torch
+torchvision
+scikit-learn
+pyttsx3
+gTTS

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand Gesture Recognition AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+    </div>
+    
+    <div class="container glass-panel">
+        <header>
+            <p>Real-Time Gesture Translation</p>
+        </header>
+
+        <main>
+            <div class="video-container">
+                <img id="videoElement" src="" alt="Camera disconnected" class="hidden">
+                <div id="videoPlaceholder" class="placeholder show">
+                    <p>Camera is matching your environment...</p>
+                    <div class="loader"></div>
+                </div>
+            </div>
+
+            <div class="metrics-panel">
+                <div class="metric-box">
+                    <span class="label">Detected Gesture</span>
+                    <h2 id="gestureOutput">-</h2>
+                </div>
+                <div class="metric-box">
+                    <span class="label">Confidence</span>
+                    <h2 id="confidenceOutput">0%</h2>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="btn primary">Start Camera</button>
+                <button id="stopBtn" class="btn secondary hidden">Stop Camera</button>
+                <div class="toggle-group">
+                    <label class="switch">
+                        <input type="checkbox" id="voiceToggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="toggle-label">Enable Voice Output</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
