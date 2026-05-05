@@ -1,4 +1,4 @@
-# Real-Time Hand Gesture Recognition AI
+# Sign-language-detection-system- (Real-Time Hand Gesture Recognition AI)
 
 A production-ready deep learning web application that detects hand gestures via your webcam and translates them into on-screen text and audio speech.
 
